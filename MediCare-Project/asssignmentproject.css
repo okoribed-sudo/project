@@ -1,0 +1,110 @@
+
+
+#navigation{
+   background: rgba(225, 225, 225, 0.15);
+   backdrop-filter: blur(25px);
+   -webkit-backdrop-filter: blur(25px);
+}
+#explore-btn{
+      background: rgba(225, 225, 225, 0.15);
+   backdrop-filter: blur(25px);
+   -webkit-backdrop-filter: blur(25px);
+}
+#up-btn{
+   background: rgba(225, 225, 225, 0.15);
+   backdrop-filter: blur(15px);
+   -webkit-backdrop-filter: blur(15px);
+}
+
+
+
+ #sect{
+   background-image: url(assets/images\ \(5\).jpg);
+   background-size: cover;
+   background-position: center;
+    background-repeat: no-repeat;
+
+    
+
+ 
+ }
+ #services{
+    display: flex;
+    justify-content: space-between;
+ }
+ #consult{
+    /* background-image: url(assets/consultationspic.jpg); */
+    background-image: url(assets/consultationspic.jpg);
+    width: 250px;
+    /* height: 300px; */
+    height: auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    
+ }
+ #face{
+    background-image: url(assets/facecleaningpic.jpg);
+     width: 250px;
+    height: auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ }
+ #skin{
+    background-image: url(assets/skincarepropics.jpg);
+      background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 145px;
+    width: 530px;
+ }
+ #perf{
+    background-image: url(assets/P[ERFIMEPIC.jpg);
+       background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 145px;
+    width: 530px;
+ }
+ #ear{
+    background-image: url(assets/EAR\ PIERCINGPIC.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 32%;
+    height: 150px;
+ }
+ #acne{
+    background-image: url(assets/ACNE\ TREATMETPIC.jpg);
+     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 32%;
+    height: 150px;
+ }
+ #white{
+    background-color: white;
+    box-shadow: 0 20px 25px rgba(0,0,0,0.1);
+    width: 32%;
+    height: 150px;
+ }
+ #red{
+    background-image: url(assets/dropgirlpic.jpg);
+     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ }
+ #pink{
+    background-image: url(assets/dropgirl2pic.jpg);
+     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ }
+ #last{
+    background-image: url(assets/housepic.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ }
